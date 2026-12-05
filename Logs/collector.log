@@ -1,5 +1,5 @@
-2026-12-05 10:00:49,407 - INFO - Starting config+proxy collection process
-2026-12-05 10:00:49,407 - INFO - Loaded 18 channels from telegram_channels.json
-2026-12-05 10:00:49,408 - INFO - Connecting to 149.154.167.91:443/TcpFull...
-2026-12-05 10:00:49,523 - INFO - Connection to 149.154.167.91:443/TcpFull complete!
-2026-12-05 10:00:50,204 - ERROR - Error in main loop: EOF when reading a line
+2026-12-05 12:00:55,057 - INFO - Starting config+proxy collection process
+2026-12-05 12:00:55,057 - INFO - Loaded 18 channels from telegram_channels.json
+2026-12-05 12:00:55,058 - INFO - Connecting to 149.154.167.91:443/TcpFull...
+2026-12-05 12:00:55,167 - INFO - Connection to 149.154.167.91:443/TcpFull complete!
+2026-12-05 12:00:55,631 - ERROR - Error in main loop: EOF when reading a line
